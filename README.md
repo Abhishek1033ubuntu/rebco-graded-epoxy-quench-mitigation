@@ -64,3 +64,20 @@ rebco-graded-epoxy-quench-mitigation/
     ├── optimize_graded_epoxy.py
     └── simulate_quench_mitigation.py
 ```
+Run either simulation module in Google Colab or a local Python environment (numpy, pandas, matplotlib):
+
+Bash
+python src/optimize_graded_epoxy.py
+python src/simulate_quench_mitigation.py
+5. Author & Intellectual Property Notes
+Author: Abhishek Singh
+
+ORCID: https://orcid.org/0009-0004-6913-096X
+
+GitHub: https://github.com/Abhishek1033ubuntu
+
+Affiliation: Independent Researcher
+
+References Policy: Literature references are withheld from public repository documentation to protect intellectual property; see REFERENCES.md for request details.
+
+Disclaimer: All simulation models use parameterized lumped electro-thermal and composite mixing laws intended for numerical exploration and pre-experimental screening.
