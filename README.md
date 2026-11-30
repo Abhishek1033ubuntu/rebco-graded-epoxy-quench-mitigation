@@ -1,7 +1,8 @@
 # REBCO Graded Epoxy and Quench Mitigation Study
 
 [![AI Collaboration: Google Gemini](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-blue)](#)
-[![Support via PayPal](https://img.shields.io/badge/Support-PayPal-00457C?logo=paypal)](https://www.paypal.me/Abhishek1033ubuntu)
+[![Support via PayPal](https://img.shields.io/badge/Support-PayPal-00457C?logo=paypal)](https://www.paypal.me/Abhishek1033ubuntu) 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24692479-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24692479)  
 
 ## 1. Real-World Case Context & International Benchmarks
 
