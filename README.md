@@ -62,14 +62,23 @@ rebco-graded-epoxy-quench-mitigation/
 ├── LICENSE
 └── src/
     ├── optimize_graded_epoxy.py
-    └── simulate_quench_mitigation.py
+    ├── simulate_quench_mitigation.py
+    ├── (sweep_cliq_trigger_times)simulate_quench_mitigation.py
+    └── (V_hotspot_mV) simulate_quench_mitigation.py
 ```
-Run either simulation module in Google Colab or a local Python environment (numpy, pandas, matplotlib):
 
-Bash
+Run the modules in Google Colab or a local Python environment (numpy, pandas, matplotlib):
+
+```Bash
 python src/optimize_graded_epoxy.py
 python src/simulate_quench_mitigation.py
-5. Author & Intellectual Property Notes
+```
+(Note: Because the two variant filenames in src/ include spaces and parentheses, quote them when running from a shell or import them directly in Python/Colab.)
+
+---
+
+## 5. Author & Intellectual Property Notes
+
 Author: Abhishek Singh
 
 ORCID: https://orcid.org/0009-0004-6913-096X
