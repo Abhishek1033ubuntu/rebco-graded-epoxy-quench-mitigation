@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "REBCO Graded Epoxy and Quench Mitigation Study"
+message: "If you use this simulation suite in your research, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: "Abhishek"
+    family-names: "Singh"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+repository-code: "https://github.com/Abhishek1033ubuntu/rebco-graded-epoxy-quench-mitigation"
+license: "MIT"
+keywords:
+  - REBCO
+  - high-temperature superconductors
+  - cryogenic epoxy
+  - graded insulation
+  - quench mitigation
+  - CLIQ
